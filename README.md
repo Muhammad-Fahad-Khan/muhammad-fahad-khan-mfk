@@ -188,6 +188,7 @@ To grow as a professional Software Engineer by contributing to real-world projec
 
 - English
 - Urdu
+- German
 
 ---
 

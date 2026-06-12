@@ -200,8 +200,10 @@ To grow as a professional Software Engineer by contributing to real-world projec
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/muhammad-fahad-khan-mfk/
-- GitHub: https://github.com/Muhammad-Fahad-Khan
+- LinkedIn: [https://www.linkedin.com/in/muhammad-fahad-khan-mfk/](https://www.linkedin.com/in/muhammad-fahad-khan-mfk/)
+- GitHub: [https://github.com/Muhammad-Fahad-Khan](https://github.com/Muhammad-Fahad-Khan)
+- Youtube: [https://www.youtube.com/@codingbykingsman](https://www.youtube.com/@codingbykingsman)
+- Instagram: [https://www.instagram.com/coding_by_kingsman](https://www.instagram.com/coding_by_kingsman)
 
 ---
 

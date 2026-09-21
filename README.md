@@ -1,213 +1,135 @@
-# muhammad-fahad-khan-mfk
+<!--
+=========================================================================
+  HOW TO USE THIS FILE (read once, then delete this comment):
+  1. Create a NEW repository on GitHub named EXACTLY your username.
+     Example: if your username is  mfk-dev  , name the repo  mfk-dev
+  2. Put this file in it as  README.md  and it shows on your profile.
+  3. Find & replace  YOUR_USERNAME  everywhere below with your real
+     GitHub username (needed for the stats to work).
+  4. Replace the LinkedIn / email links with yours (or delete them).
+=========================================================================
+-->
 
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Muhammad+Fahad+Khan+(MFK);Full-Stack+Developer+%7C+HPC+Cluster+Admin;CTO+%40+Resoviq;PERN+%26+.NET+%7C+Linux+%2B+DevOps+Infrastructure" alt="Muhammad Fahad Khan" />
 
-# Muhammad Fahad Khan (MFK)
+<br/>
 
-🚀 Software Engineer | Full Stack Developer | .NET Developer | MERN Stack Developer | Backend Engineer
+<a href="https://the-mfk.tech"><img src="https://img.shields.io/badge/Portfolio-the--mfk.tech-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://resoviq.com"><img src="https://img.shields.io/badge/CTO-Resoviq-0A0A0A?style=for-the-badge&logo=rocket&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=6c63ff&label=PROFILE+VIEWS" />
 
-I am Muhammad Fahad Khan (MFK), a Software Engineering graduate with strong knowledge of full-stack web development and backend systems.
-
-I have practical experience in developing real-world software applications using modern technologies including:
-
-- MERN Stack (MongoDB, Express, React, Node.js)
-- ASP.NET Core / MVC
-- Python (Flask)
-- C# / .NET Development
-- SQL Server / MySQL
-
-I have a disciplined approach to problem-solving, clean architecture understanding and strong teamwork skills. My goal is to contribute to scalable, efficient and production-level software systems.
-
----
-
-## 💼 Professional Experience
-
-### Junior Software Developer – Bahria Town IT Department, Rawalpindi
-**Jan 2026 – Apr 2026**
-
-- Developed HR & Employee Management System using ASP.NET Core MVC and SQL Server
-- Built BTIA official web application and student management mobile app
-- Worked on backend logic, database design and API integration
-- Implemented Entity Framework Core (Code-First approach)
-- Followed clean architecture and real-world software design principles
+</div>
 
 ---
 
-### Web Application Developer – GreenAi (NASTP), Rawalpindi
-**Jul 2025 – Sep 2025**
+## 👋 About Me
 
-- Developed dashboard for live sensor data visualization using Flask
-- Integrated APIs for real-time data handling
-- Designed dynamic UI using Jinja templates
-- Improved application performance using optimized backend logic
+I'm **Muhammad Fahad Khan (MFK)** — a Software Engineer who builds full-stack web apps and runs the servers they live on. I work across the **PERN** and **.NET** stacks on the software side, and manage **Linux-based HPC (High-Performance Computing) clusters** on the infrastructure side.
 
----
-
-### .NET Developer – Software & Quest Global, Islamabad
-**Feb 2025 – Jul 2025**
-
-- Worked on ASP.NET and ASP.NET Core web applications
-- Developed backend services using C# and LINQ
-- Managed SQL Server database integration
-- Worked with AJAX and JSON-based API communication
-- Gained experience in enterprise-level software development lifecycle
+- 🛰️ **HPC Cluster Administrator** @ GreenAi — NASTP, Rawalpindi
+- 🚀 **CTO & Co-founder** @ [Resoviq](https://resoviq.com) — software & business services agency
+- 🧠 Interested in **AI/ML workloads, automation, and scalable backend systems**
+- 🎓 BS Software Engineering — NUML, Rawalpindi
+- 🌐 Portfolio → **[the-mfk.tech](https://the-mfk.tech)**
 
 ---
 
-### SEO Specialist – 99 Technologies.ai, Islamabad
-**Jun 2024 – Feb 2025**
+## 🛠️ Tech Stack
 
-- Implemented On-page & Off-page SEO strategies
-- Built backlinks, citations and Web 2.0 profiles
-- Improved website ranking through optimized content
-- Worked on Google Search Console optimization
+**Languages**
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-### Frontend Developer – Journey at Overseas Website, Rawalpindi
-**Nov 2023 – Jan 2024**
+**Frontend**
 
-- Developed responsive frontend using HTML, CSS, JavaScript
-- Improved UI/UX design and user experience
-- Built landing pages for real-world website project
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
----
+**Backend**
 
-## 🎓 Education
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-### Bachelor of Science in Software Engineering (BSSE)
-**NUML Rawalpindi | Sep 2022 – Jun 2026**
+**Databases & ORM**
 
-- Software Engineering fundamentals
-- Web & Mobile Development
-- Databases & System Design
-- Software Engineering methodologies
-- AI and Information Security basics
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
----
+**DevOps & Infrastructure**
 
-### Diploma of Associate Engineering (DAE - CIT)
-**PBTE Lahore | Aug 2018 – Jun 2021**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![VPS](https://img.shields.io/badge/VPS_%2F_Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-Grade: B  
-- Programming fundamentals  
-- Database systems  
-- Networking basics  
-- Software development concepts  
+**Tools**
 
----
-
-### Matriculation (Computer Science)
-**FBISE Islamabad | Sep 2016 – Jun 2018**
-
-Grade: C
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-## 🧠 Technical Skills
+## 📊 GitHub Stats
 
-**Frontend:**
-HTML, CSS, JavaScript, React.js, React Native
+<div align="center">
 
-**Backend:**
-C#, ASP.NET Core, Node.js, Python, Flask
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-**Databases:**
-SQL Server, MySQL, MongoDB
+<br/>
 
-**Tools:**
-GitHub, Jira, Vercel, Postman
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
 
-**SEO Skills:**
-On-page SEO, Off-page SEO, Backlinks, Citations, Google Search Console
+<br/>
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" />
 
-## 🚀 Projects
-
-### Hand Gesture Control System (FYP)
-- Built using Python, OpenCV, cvzone
-- Real-time mouse control, volume control & screenshots
-- Achieved **1st Position in BSSE Department**
+</div>
 
 ---
 
-### Full Stack Web Application (React + Node.js + SQL Server)
-- Built REST API-based full-stack system
-- Integrated frontend with backend database
+## 🚀 Featured Projects
+
+| Project | Stack | What it does |
+|---------|-------|--------------|
+| **Hand Gesture Recognition** 🏆 | Python, OpenCV, cvzone | Real-time gesture control for mouse, volume & screenshots — *1st place, BSSE Final Year Project* |
+| **Resoviq CMS** | PostgreSQL, Express, React, Node (PERN) | Company website + admin panel with role-based access control |
+| **Gym Management System** | ASP.NET Core MVC, SQL Server | Members, memberships, trainers, attendance & payments |
+| **Jewellery Management System** | ASP.NET Core MVC, SQL Server | Role-based inventory, sales, customers & transactions |
+| **Complaint Management System** | ASP.NET, SQL Server | Multi-project complaints with approval workflow |
+
+> 📌 *Tip: pin your 6 best repos on your profile so these show up as cards.*
 
 ---
 
-### Complaint Management System (ASP.NET + SQL Server)
-- Role-based multi-user system
-- Project-level access control
-- Department workflow approval system
+<div align="center">
 
----
+### 💬 Let's build something reliable together.
 
-### Inventory Management System (ASP.NET Core + SQL Server)
-- Stock tracking system
-- Product and employee transaction management
-- Real-time database updates
+<a href="https://the-mfk.tech"><img src="https://img.shields.io/badge/Visit_my_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
----
+<br/><br/>
 
-### MERN Stack Portfolio Website
-- Personal portfolio using MongoDB, Express, React, Node.js
-- Dynamic project showcase system
+<i>"Efficient, reliable software — from the code to the cluster."</i>
 
----
-
-### E-Commerce Website
-- Product display system with variations
-- Improved UI/UX shopping experience
-
----
-
-## 🎯 Career Objective
-
-To grow as a professional Software Engineer by contributing to real-world projects in a reputable organization, while continuously improving my skills in full-stack development, backend systems and modern software technologies.
-
----
-
-## 📜 Certifications
-
-- Generative AI Application Developer – NCEAC (HEC Pakistan)
-- MS Office Management – National Institute of Computer Sciences
-- Foundation of Data Science
-- Google AI Essentials
-- Introduction to Python
-
----
-
-## 🌐 Languages
-
-- English
-- Urdu
-- German
-
----
-
-## 🤝 Activities & Volunteering
-
-- Social Media & Web Member – NSESR Society, NUML Rawalpindi  
-- Managed digital presence and event awareness campaigns  
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: [https://www.linkedin.com/in/muhammad-fahad-khan-mfk/](https://www.linkedin.com/in/muhammad-fahad-khan-mfk/)
-- GitHub: [https://github.com/Muhammad-Fahad-Khan](https://github.com/Muhammad-Fahad-Khan)
-- Youtube: [https://www.youtube.com/@codingbykingsman](https://www.youtube.com/@codingbykingsman)
-- Instagram: [https://www.instagram.com/coding_by_kingsman](https://www.instagram.com/coding_by_kingsman)
-
----
-
-## ⚡ Note
-
-This profile represents my journey as Muhammad Fahad Khan (MFK) in Software Engineering, Full Stack Development and Backend Systems.
+</div>
